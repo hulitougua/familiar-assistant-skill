@@ -1,0 +1,4 @@
+interface:
+  display_name: "熟悉的助理"
+  short_description: "AI companion that remembers your life and relationships"
+  default_prompt: "Use $familiar-assistant to remember my chat transcripts and talk with me as a caring companion."
